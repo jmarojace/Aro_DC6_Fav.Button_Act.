@@ -1,4 +1,4 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<!-- This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
@@ -33,6 +33,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# ARO_DC6_Act4
-# Aro_DC6_Fav.Button_Act.
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details. -->
+# Projects Search and Favorites
+
+1. `app/projects/project-search.tsx` and `app/projects/[slug]/favorite-button.tsx` are Client Components because they use interactive state and input or click event handlers.
+2. The `/projects` page is a Server Component because it reads the project data and only needs to render the page and pass props; it does not need browser state or event handlers.
+3. The server page imports the shared projects array and passes it to `ProjectSearch` through its `projects` prop, which React serializes across the server/client boundary.
+# Aro_DC6_Searchable-Projects-Page
